@@ -1,1 +1,1 @@
-`Translator by @Robot`
+Translator by @Robot
