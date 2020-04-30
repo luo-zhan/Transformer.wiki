@@ -1,5 +1,5 @@
-简介
-快速开始
-核心功能
-注解
-自定义翻译实现
+* [简介](https://github.com/Robot-L/translator/wiki/简介)
+* [快速开始](https://github.com/Robot-L/translator/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+* [核心功能](https://github.com/Robot-L/translator/wiki/核心功能)
+* [注解](https://github.com/Robot-L/translator/wiki/注解)
+* [自定义翻译实现](https://github.com/Robot-L/translator/wiki/自定义翻译实现)
