@@ -1,1 +1,1 @@
-下一页
+下一章：[核心功能](https://github.com/Robot-L/translator/wiki/核心功能)
