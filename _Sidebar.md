@@ -1,6 +1,6 @@
 1. [简介](https://github.com/Robot-L/translator/wiki/简介)
 2. [快速开始](https://github.com/Robot-L/translator/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 3. [核心功能](https://github.com/Robot-L/translator/wiki/核心功能)
-4. [数据字典转换](https://github.com/Robot-L/translator/wiki/注解)
+4. [数据字典转换](https://github.com/Robot-L/translator/wiki/数据字典转换)
 5. [枚举转换](https://github.com/Robot-L/translator/wiki/枚举转换)
 5. [自定义翻译实现](https://github.com/Robot-L/translator/wiki/自定义翻译实现)
