@@ -2,7 +2,7 @@
 2. [快速开始](https://github.com/Robot-L/translator/wiki/快速开始)
 3. 功能介绍
    - [数据字典转换 @TransformDict](https://github.com/Robot-L/translator/wiki/数据字典转换%20@TransformDict)
-   - [枚举转换](https://github.com/Robot-L/translator/wiki/枚举转换)
+   - [枚举转换 @TransformEnum](https://github.com/Robot-L/translator/wiki/枚举转换%20@TransformEnum)
    - [外键转换](https://github.com/Robot-L/translator/wiki/外键转换)
    - [自定义转换](https://github.com/Robot-L/translator/wiki/自定义转换)
    - [功能详解](https://github.com/Robot-L/translator/wiki/深入了解)
