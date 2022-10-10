@@ -1,8 +1,9 @@
 1. [简介](https://github.com/Robot-L/translator/wiki/简介)
 2. [快速开始](https://github.com/Robot-L/translator/wiki/快速开始)
 3. 功能介绍
-  1. [深入了解](https://github.com/Robot-L/translator/wiki/深入了解)
-  2. [数据字典转换](https://github.com/Robot-L/translator/wiki/数据字典转换)
-  3. [枚举转换](https://github.com/Robot-L/translator/wiki/枚举转换)
-  4. [外键转换](https://github.com/Robot-L/translator/wiki/外键转换)
-  5. [自定义转换](https://github.com/Robot-L/translator/wiki/自定义转换)
+   
+   - [数据字典转换](https://github.com/Robot-L/translator/wiki/数据字典转换)
+   - [枚举转换](https://github.com/Robot-L/translator/wiki/枚举转换)
+   - [外键转换](https://github.com/Robot-L/translator/wiki/外键转换)
+   - [自定义转换](https://github.com/Robot-L/translator/wiki/自定义转换)
+   - [功能详解](https://github.com/Robot-L/translator/wiki/深入了解)
