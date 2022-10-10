@@ -4,4 +4,4 @@
     1. [深入了解](https://github.com/Robot-L/translator/wiki/深入了解)
     4. [数据字典转换](https://github.com/Robot-L/translator/wiki/数据字典转换)
     5. [枚举转换](https://github.com/Robot-L/translator/wiki/枚举转换)
-    5. [自定义翻译实现](https://github.com/Robot-L/translator/wiki/自定义翻译实现)
+    5. [自定义转换](https://github.com/Robot-L/translator/wiki/自定义转换)
