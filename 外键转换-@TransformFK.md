@@ -28,10 +28,21 @@ public @interface TransformFK {
 ```
 
 ### 使用示例
+外键转换功能依赖mybatis-plus，作为额外的扩展包，首先引入扩展包依赖：
+```xml
+     <dependency>
+         <groupId>io.github.luo-zhan</groupId>
+         <artifactId>transform-extension-for-mybatis-plus</artifactId>
+         <version>2.0.0-RELEASE</version>
+     </dependency>
+```
+接着在字段上使用`@TransformFK`注解：
 ```java
 private Long classId;
 
 @TransformFK(mapper = ClassMapper.class, to="name")
 private String className;
 ```
+mapper属性指定外键表的Mapper类，to属性指定外键表对应的实体中的目标字段，如班级实体有三个字段（id，name，desc），想将班级id转换成班级名称（name），to就指定“name”字段
+
 ### Enjoy transforming!
