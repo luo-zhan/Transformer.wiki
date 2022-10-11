@@ -3,8 +3,9 @@
 
 当数据对象中的外键id要转换成名称时，如果使用连表查询，就不得不放弃MybatisPlus、JPA等框架提供的单表查询增强功能。
 
+所以这种表中的外键仅仅用来展示外键id对应的名字，而不会涉及外键表的查询条件时，在业务逻辑上就是等价于一个单表查询，可以用转换插件来实现
 
-注解定义
+## 注解定义
 ```java
 public @interface TransformFK {
     /**
@@ -26,10 +27,11 @@ public @interface TransformFK {
 }
 ```
 
-示例：
+### 使用示例
 ```java
 private Long classId;
 
 @TransformFK(mapper = ClassMapper.class, to="name")
 private String className;
 ```
+### Enjoy transforming!
