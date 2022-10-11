@@ -5,4 +5,5 @@
    - [数据字典转换 @TransformDict](https://github.com/Robot-L/translator/wiki/数据字典转换%20@TransformDict)
    - [外键转换 @TransformFK](https://github.com/Robot-L/translator/wiki/外键转换%20@TransformFK)
    - [自定义转换](https://github.com/Robot-L/translator/wiki/自定义转换)
-   - [功能详解](https://github.com/Robot-L/translator/wiki/深入了解)
+   - [解包器](https://github.com/Robot-L/translator/wiki/解包器)
+4. [深入了解](https://github.com/Robot-L/translator/wiki/深入了解)
