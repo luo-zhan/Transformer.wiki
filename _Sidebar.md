@@ -1,6 +1,6 @@
 1. [简介](https://github.com/Robot-L/translator/wiki/简介)
 2. [快速开始](https://github.com/Robot-L/translator/wiki/快速开始)
-3. 功能介绍
+3. [功能介绍](https://github.com/Robot-L/translator/wiki/功能介绍)
    - [枚举转换 @TransformEnum](https://github.com/Robot-L/translator/wiki/枚举转换%20@TransformEnum)
    - [数据字典转换 @TransformDict](https://github.com/Robot-L/translator/wiki/数据字典转换%20@TransformDict)
    - [外键转换 @TransformFK](https://github.com/Robot-L/translator/wiki/外键转换%20@TransformFK)
