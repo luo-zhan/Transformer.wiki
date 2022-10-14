@@ -7,4 +7,5 @@
    - [外键转换 @TransformFK](https://github.com/Robot-L/translator/wiki/外键转换%20@TransformFK)
    - [自定义转换](https://github.com/Robot-L/translator/wiki/自定义转换)
    - [解包器](https://github.com/Robot-L/translator/wiki/解包器)
+   - [嵌套转换](https://github.com/Robot-L/translator/wiki/嵌套转换)
 4. [深入了解](https://github.com/Robot-L/translator/wiki/深入了解)
