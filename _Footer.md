@@ -1,1 +1,1 @@
-Translator by @Robot
+By @Robot
