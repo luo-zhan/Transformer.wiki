@@ -15,7 +15,7 @@ public ResultWrapper<IPage<StudentVO>> getStudentWrapper() {
     return ResultWrapper.success(getStudentPage());
 }
 ```
-向如上两种示例，Transformer是无法识别返回特殊类型的，这时就需要解包器Unwrapper上场了
+如上，Transformer是无法识别返回特殊类型的，这时就需要解包器Unwrapper上场了
 
 ## 解包器示例
 在Transformer的myabatis-plus扩展包中，已经实现了IPage的UnWrapper，源码如下：
@@ -32,9 +32,9 @@ public class IPageUnWrapper<T> implements UnWrapper<IPage<T>> {
 
 }
 ```
-实现非常简单，实现UnWrapper接口，并指定目标类型的泛型，在方法中实现目标类型的解包逻辑，需要注意的是，解包后的类型虽然定义为Object，但实际上必须是返回集合或者Bean
+实现非常简单，框架IPageUnWrapper实现UnWrapper接口，并指定目标类型的泛型，在方法中实现目标类型的解包逻辑，需要注意的是，解包后的类型虽然定义为Object，但实际上必须是返回集合或者Bean
 
-然后注册到srping容器中就能生效了：
+然后注册到spring容器中就能生效了：
 ```
     /**
      * 注册IPage解包器
