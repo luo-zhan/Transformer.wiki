@@ -1,13 +1,14 @@
 ## 定义
 所谓解包器，就是把原始数据从包装类中解析出来的类，Transformer支持在方法上使用@Transform开启自动转换功能，但是要求方法返回值必须是集合或者Bean对象，那如果返回类型上有包装类如IPage，ResultWrapper等怎么办？
+如下所示，常见的两种场景：
 ```java
-// 使用IPage包装，常见于分页查询
+// 1、使用IPage包装，常见于分页查询
 @Transform
 public IPage<StudentVO> getStudentPage() {
 ...
 }
 
-// 使用ResultWrapper包装，常见于统一返回数据格式
+// 2、使用ResultWrapper包装，常见于统一返回数据格式
 @Transform
 public ResultWrapper<IPage<StudentVO>> getStudentWrapper() {
     return ResultWrapper.success(getStudentPage());
