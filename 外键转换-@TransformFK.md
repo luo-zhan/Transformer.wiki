@@ -45,4 +45,6 @@ private String className;
 ```
 mapper属性指定外键表的Mapper类，to属性指定外键表对应的实体中的目标字段，如班级实体有三个字段（id，name，desc），想将班级id转换成班级名称（name），to就指定“name”字段
 
+> 注意，由于字段转换是在web层使用，直接使用dao层的类是不规范的做法，所以正规项目这种场景会用自定义转换去实现
+
 ### Enjoy transforming!
